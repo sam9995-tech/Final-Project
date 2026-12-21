@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+	<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Homepage</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header>
+			<h1>Shayla Mohamed</h1>
+			<nav class="menu">
+				<img class="logo" src="Art/Logo.png">
+				<a href="index.html">
+					<button style="background-color: #ffa8f5; border-color: #bf39b0">Home</button>
+				</a>
+				<a href="modeling.html">
+					<button>3D Modeling</button>
+				</a>
+				<a href="animation.html">
+					<button>Animation</button>
+				</a>
+				<a href="fine.html">
+					<button>Fine Arts</button>
+				</a>
+				<a href="photo.html">
+					<button>Photos</button>
+				</a>
+				<a href="games.html">
+					<button>Video Games</button>
+				</a>
+			</nav>
+		</header>
+		<main>
+			<div id="container">
+				<video class="item1" controls preload="metadata">
+					<source src="Art/PortfolioReel.mp4" type="video/mp4">
+				</video>
+				<div class="item2">
+					<h2>Moving Art</h2>
+					<h3>Includes:</h3>
+					<ul>
+						<li>3D Animation</li>
+						<li>2D Animation</li>
+						<li>Live Action</li>
+					</ul>
+				</div>
+				<div class="item3">
+					<div id="carousel">
+						<img style="width: 80%;" src="Art/3DModeling/TableSettingLightingUpdate.jpg">
+					</div id="carouselMenu">
+					<button style="background: none; border:none;">
+						<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100">
+							<polygon id="previous" class="interactive-btn" points="110,0 50,30 110,60"/>
+							<text x="190" y="40" id="caption">1 out of 8</text>
+							<polygon id="next" class="interactive-btn" points="370,0 430,30 370,60"/>
+						</svg>
+					</button>
+				</div>
+				<div  style= "margin-right: 5em;" class="item4">
+					<h2>Still Art</h2>
+					<h3>Includes:</h3>
+					<ul>
+						<li>3D Modeling</li>
+						<li>Paintings</li>
+						<li>Drawings</li>
+						<li>Photography</li>
+					</ul>
+				</div>
+			</div>
+	<script src="interaction.js"></script>
+	</body>
+</html>
